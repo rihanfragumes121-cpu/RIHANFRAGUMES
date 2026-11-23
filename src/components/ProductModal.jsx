@@ -20,11 +20,15 @@ export default function ProductModal({ product, onClose }) {
         <button ref={closeRef} className="modal-close" onClick={onClose} aria-label="Close details"><X size={22} /></button>
         <img className="modal-img" src={p.image} alt={`${p.name} perfume bottle and box by RIHAN FRAGUMES`} />
         <div className="modal-body">
+          <span className="winter-modal-badge">WINTER OFFER</span>
           <p className="family">{p.family}</p>
           <h2 id="pm-title">{p.name}</h2>
           <p className="character">{p.character}</p>
-          <p className="price"><strong>₹{PRICE}</strong> <s>₹{MRP}</s> <span>Save ₹{SAVING}</span></p>
-          <p className="meta">{p.quantity ? p.quantity : 'Quantity to be confirmed'}{p.lasting ? ` · Lasts ${p.lasting}` : ''}</p>
+          <p className="price"><strong>{String.fromCharCode(8377)}{PRICE}</strong> <s>{String.fromCharCode(8377)}{MRP}</s> <span>Save {String.fromCharCode(8377)}{SAVING}</span></p>
+          <p className="meta">
+            {p.quantity}
+            {p.lasting && `Lasts ${p.lasting}`}
+          </p>
           {p.bestFor && <p className="meta">Best for: {p.bestFor.join(', ')}</p>}
           <Notes product={p} />
           <a className="btn btn-gold" href={whatsappUrl(p)} target="_blank" rel="noopener noreferrer"><MessageCircle size={18} /> Order {p.name} on WhatsApp</a>

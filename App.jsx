@@ -130,10 +130,18 @@ export default function App() {
           </ul>
         </section>
 
-        <section className="insta">
-          <h2>Follow RIHAN FRAGUMES on Instagram</h2>
-          <a className="btn btn-line" href={BRAND.instagram} target="_blank" rel="noopener noreferrer"><Instagram size={18} /> @rihanfragumes</a>
-        </section>
+       <section className="insta">
+  <h2>Follow RIHAN FRAGUMES</h2>
+
+  <a className="btn btn-line" href={BRAND.instagram} target="_blank" rel="noopener noreferrer">
+    <Instagram size={18} /> @rihanfragumes
+  </a>
+
+  <a className="btn btn-line" href="https://youtube.com/@rehan_vlogs9107" target="_blank" rel="noopener noreferrer">
+    YouTube
+  </a>
+</section>
+
 
         <section id="contact" className="contact">
           <h2>Contact</h2>

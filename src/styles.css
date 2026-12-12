@@ -1316,7 +1316,11 @@ html, body, #root {
 .discount-tag {
   background: var(--gold);
   color: #17130b;
-  letter-spacing: .08em;
-  font-size: 10px;
-  padding: 7px 9px;
+  letter-spacing: .03em;
+  font-size: 7px;
+  font-weight: 700;
+  padding: 4px 5px;
+  max-width: 120px;
+  line-height: 1.2;
+  text-align: center;
 }

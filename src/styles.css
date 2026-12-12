@@ -1301,7 +1301,7 @@ html, body, #root {
     box-shadow: 0 5px 25px rgba(0, 0, 0, 0.4);
   }
 }
-.winter-modal-badge {
+.weekend-modal-badge {
   display: inline-flex;
   width: fit-content;
   padding: 7px 12px;

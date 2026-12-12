@@ -26,6 +26,7 @@ export default function App() {
   ), [search])
 
   const cartCount = cart.reduce((sum, item) => sum + item.qty, 0)
+  const rupee = String.fromCharCode(8377)
   const cartTotal = cart.reduce((sum, item) => sum + item.qty * PRICE, 0)
 
   const addToCart = (product) => {
@@ -133,7 +134,7 @@ export default function App() {
                   return (
                     <article className="shop-product" key={p.id}>
                       <div className="product-image" onClick={() => setActive(p)}>
-                        <span className="discount-tag">WINTER OFFER</span>
+                        <span className="discount-tag">SATURDAY & SUNDAY OFFER</span>
                         <img src={p.image} alt={p.name} loading="lazy"/>
                       </div>
                       <div className="shop-product-info">
@@ -207,17 +208,17 @@ export default function App() {
                     <img src={item.image} alt={item.name}/>
                     <div className="cart-item-info">
                       <strong>{item.name}</strong>
-                      <span>Ã¢â€šÂ¹{PRICE} Ã¢â‚¬Â¢ {item.quantity}</span>
+                      <span>{String.fromCharCode(8377)}{PRICE} {"\u2022"} {item.quantity}</span>
                       <div className="quantity-control">
                         <button onClick={() => changeQty(item.id, -1)}><Minus size={15}/></button>
                         <span>{item.qty}</span>
                         <button onClick={() => changeQty(item.id, 1)}><Plus size={15}/></button>
                       </div>
                     </div>
-                    <strong>Ã¢â€šÂ¹{item.qty * PRICE}</strong>
+                    <strong>{String.fromCharCode(8377)}{item.qty * PRICE}</strong>
                   </div>
                 ))}
-                <div className="cart-total"><span>Total</span><strong>Ã¢â€šÂ¹{cartTotal}</strong></div>
+                <div className="cart-total"><span>Total</span><strong>{String.fromCharCode(8377)}{cartTotal}</strong></div>
                 <p className="prepaid-note">Prepaid only. Payment details will be shared on WhatsApp.</p>
                 <button className="shop-primary-btn checkout-btn" onClick={checkout}>
                   Order on WhatsApp <MessageCircle size={18}/>

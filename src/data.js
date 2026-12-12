@@ -10,7 +10,7 @@ export const BRAND = {
   address: 'RIHAN FRAGUMES, Aksha Society, Sant Tukaram Nagar, Pimpri, Near YCM Hospital.',
 }
 export const MRP = 799
-export const PRICE = 699
+export const PRICE = 550
 export const SAVING = MRP - PRICE
 
 // VELOUR quantity is unconfirmed: set `quantity: '50 ML'` (or the real value) and it appears everywhere, including the WhatsApp message.

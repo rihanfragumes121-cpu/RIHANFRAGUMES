@@ -20,7 +20,7 @@ export default function ProductModal({ product, onClose }) {
         <button ref={closeRef} className="modal-close" onClick={onClose} aria-label="Close details"><X size={22} /></button>
         <img className="modal-img" src={p.image} alt={`${p.name} perfume bottle and box by RIHAN FRAGUMES`} />
         <div className="modal-body">
-          <span className="winter-modal-badge">WINTER OFFER</span>
+          <span className="weekend-modal-badge">SATURDAY & SUNDAY OFFER</span>
           <p className="family">{p.family}</p>
           <h2 id="pm-title">{p.name}</h2>
           <p className="character">{p.character}</p>
